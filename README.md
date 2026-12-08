@@ -1,10 +1,10 @@
 # WordPress Plugins
 
-Lightweight, dependency-free WordPress plugins for content analysis, analytics and SEO. They are built for Turkish-language sites, but nothing in them is site-specific.
+Lightweight, dependency-free WordPress plugins for content analysis, analytics and SEO. Nothing in them is site-specific.
 
 | Plugin | What it does |
 |---|---|
-| [Anahtar Kelime Yoğunluğu](anahtar-kelime-yogunlugu) (Keyword Density) | Shows the count and percentage of single words and 2-, 3- and 4-word phrases in an article. It updates live in the editor before publishing, and an admin tool can analyze any published URL, including theme-generated pages and pages on other sites. Optional Turkish stemming groups inflected forms (*işyerinde, işyerlerinde → işyeri*). Works with the Classic and Block editors. |
+| [Keyword Density Analyzer](https://github.com/oguz-ozturk9241/keyword-density-analyzer) | Moved to its own repository. Live keyword density for English and Turkish content, with stemming and published-page analysis. |
 | [Açılış Sayfası Takibi](acilis-sayfasi-takibi) (Landing Page Tracker) | Tracks which page visitors land on, day by day, and separates Google organic, Google Ads, direct and other traffic. **Privacy-friendly:** no cookies, no stored IP addresses and no external services. |
 | [Özel Sayfa Şema](ozel-sayfa-sema) (Per-page Schema & Meta) | Adds a custom meta description and a custom JSON-LD schema box to every post and page. It detects popular SEO plugins and avoids printing a duplicate meta description. |
 
